@@ -32,12 +32,12 @@ Stars, followers and subscribers like you, is what motivate me to take on more c
 
 ---
 <!--
-💬 Ask me about Pro versions ... They're custom versions (free for NGOs) tailored to meet specific business requirements. Instead of throwing any sales pitches for Pro versions, I recommend using my free community projects. When you need a custom version for your NGO, reach out to me. -->
+💬 Ask me about Pro versions ... They're custom versions (free for NGOs) tailored to meet specific business requirements. Instead of throwing any sales pitches for Pro versions, I recommend using my free community projects. When you need a custom version for your NGO, reach out to me.
 
 📫 How to reach me ... Most of my blogs/videos focus on building real-life Professional apps/projects. For better assistance, provide detailed error screenshots and console logs at GitHub repository instead of using YouTube Chat.
 
 Please use the GitHub repository issues tab. Check open/closed issues first, as your questions may already be answered there. If not, open a new issue with comprehensive details.
-<!--
+
 ### 😄 My Bio: ...
 <A href="https://amitxshukla.github.io/aboutus">https://amitxshukla.github.io</a><br/>
 
@@ -45,6 +45,7 @@ Please use the GitHub repository issues tab. Check open/closed issues first, as 
 -->
 
 ## 💡 Latest: Gen AI Startup
+<a href = "https://github.com/AmitXShukla/GenAI/blob/master/AI-Agents/NemoClaw.md">NemoClaw OpenClaw - Fraud Detection Enterprise AI Agent</a><br><br>
 <a href="https://github.com/Dankflee/RAG-Time_Expense_HR/tree/main">RAG based HR Time & Expense Management App</a><br>
 <a href="https://github.com/AmitXShukla/AgentsOfAI">free eBook: AgentsOfAI ~ Hack the Core : AutoGen 0.4 Unleashed <img width="100" height="140" alt="image" src="https://github.com/user-attachments/assets/f013e626-2209-4314-acde-16254b6c4598" />
 </a><br/>
