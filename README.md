@@ -44,19 +44,31 @@ Please use the GitHub repository issues tab. Check open/closed issues first, as 
 ## ⚡ Complete Projects with source code
 -->
 
+Author: <a href="https://github.com/AmitXShukla/AgentsOfAI"><img width="50" height="70" alt="image" src="https://github.com/user-attachments/assets/f013e626-2209-4314-acde-16254b6c4598" />
+</a>   <a href="https://amitxshukla.github.io/Mojo/intro.html"><img width="200" height="50" alt="image" src="https://amitxshukla.github.io/Mojo/_static/logo.png" />
+</a><br/><br/>
 ## 💡 Latest: Gen AI Startup
-<a href = "https://github.com/AmitXShukla/GenAI/blob/master/AI-Agents/NemoClaw.md">NemoClaw OpenClaw - Fraud Detection Enterprise AI Agent</a><br><br>
+<a href = "https://github.com/AmitXShukla/GenAI/blob/master/AI-Agents/NemoClaw.md">NemoClaw OpenClaw - Fraud Detection Enterprise AI Agent</a><br>
 <a href="https://github.com/Dankflee/RAG-Time_Expense_HR/tree/main">RAG based HR Time & Expense Management App</a><br>
-<a href="https://github.com/AmitXShukla/AgentsOfAI">free eBook: AgentsOfAI ~ Hack the Core : AutoGen 0.4 Unleashed <img width="100" height="140" alt="image" src="https://github.com/user-attachments/assets/f013e626-2209-4314-acde-16254b6c4598" />
-</a><br/>
-
 <a href="https://github.com/AmitXShukla/GenAI">Grok 3.0</a> - <a href="https://github.com/AmitXShukla/GenAI/blob/master/Grok3.0/grok3.ipynb">demo</a><br/>
-<a href="https://github.com/AmitXShukla/GenAI">AI Agents - Deepseek-R1, llama 3.3, AutoGen0.4</a> - <a href="https://github.com/AmitXShukla/GenAI/blob/master/AI-Agents/ai-agents.ipynb">Lesson 8</a><br/><br/>
+<a href="https://github.com/AmitXShukla/GenAI">AI Agents - Deepseek-R1, llama 3.3, AutoGen0.4</a> - <a href="https://github.com/AmitXShukla/GenAI/blob/master/AI-Agents/ai-agents.ipynb">Lesson 8</a><br/>
 <a href="https://github.com/AmitXShukla/GenAI">OCR Vision AI app</a> - <a href="https://github.com/AmitXShukla/GenAI/blob/master/OCR/OCR.ipynb">Lesson 7</a><br/>
-<a href="https://github.com/AmitXShukla/GenAI">Face Recognition AI app</a> - <a href="https://github.com/AmitXShukla/GenAI/blob/master/FaceRecognition/FAISS.ipynb">Lesson 6</a><br/><br/>
+<a href="https://github.com/AmitXShukla/GenAI">Face Recognition AI app</a> - <a href="https://github.com/AmitXShukla/GenAI/blob/master/FaceRecognition/FAISS.ipynb">Lesson 6</a><br/>
 <a href="https://github.com/AmitXShukla/GenAI">Gen AI RAG llama3.2 ollama app</a><br/>
 <a href="https://github.com/AmitXShukla/GoogleCommunity">Google Community</a><br/>
-<!--<a href="https://github.com/AmitXShukla/LGWatch">LG WebOS TV App</a>-->
+<a href="https://github.com/AmitXShukla/LGWatch">LG WebOS TV App</a>
+
+## 🌱 Data Analytics
+<a href="https://github.com/AmitXShukla/RPA/blob/main/notebooks/Python%20-%20Polars%20dataframe%20complete%20user%20guide.ipynb">The Ultimate Guide to Data Wrangling with Python | Rust Polars Data Frame</a><br/>
+
+## 🤖 Automation
+
+#### Python, Gen AI
+<a href="https://github.com/AmitXShukla/RPA">RPA (using Llama 2, ChatGPT, Python, BARD)</a><br/>
+<a href="https://github.com/AmitXShukla/RPA/blob/main/notebooks/llama2-UseCases.ipynb">Llama 2 Installation Windows/Linux</a><br/>
+<a href="https://github.com/AmitXShukla/RPA/blob/main/notebooks/llama2-Efficient%20Time%20and%20Expense%20Monitoring%20with%20Llama%202.ipynb">Efficient Time and Expense Monitoring with Llama 2</a><br/>
+<a href="https://github.com/AmitXShukla/RPA/blob/main/notebooks/llama2-Using%20Llama%202%20as%20OCR%20Vision%20AI.ipynb">OCR Vision Document AI using Llama 2, ChatGPT</a><br/>
+<a href="https://github.com/AmitXShukla/RPA/blob/main/notebooks/llama2-as%20Supply%20Chain%20assistant.ipynb">Automating Supply Chain, 3 way Match, Duplicate Invoices</a><br/>
 
 ## ⚡ Flutter
 <a href="https://github.com/AmitXShukla/Delivery.git">Ride | Service | Delivery Mangament app made in Flutter, Parse, Back4App MongoDB framework</a><br/>
@@ -74,18 +86,6 @@ Please use the GitHub repository issues tab. Check open/closed issues first, as 
 <A href="https://github.com/AmitXShukla/Visitor-Management-App">Visitor Management App</a><br/>
 <A href="https://github.com/AmitXShukla/GPS-Mobile-Tracking-App">GPS Mobile Tracking App</a><br/>
 <A href="https://github.com/AmitXShukla/Mobile-Picture-GPS-Tracking-Attendance-APP">Mobile Picture & GPS Employee Attendance App</a><br/>
-
-## 🤖 Automation
-
-#### Python, Gen AI
-<a href="https://github.com/AmitXShukla/RPA">RPA (using Llama 2, ChatGPT, Python, BARD)</a><br/>
-<a href="https://github.com/AmitXShukla/RPA/blob/main/notebooks/llama2-UseCases.ipynb">Llama 2 Installation Windows/Linux</a><br/>
-<a href="https://github.com/AmitXShukla/RPA/blob/main/notebooks/llama2-Efficient%20Time%20and%20Expense%20Monitoring%20with%20Llama%202.ipynb">Efficient Time and Expense Monitoring with Llama 2</a><br/>
-<a href="https://github.com/AmitXShukla/RPA/blob/main/notebooks/llama2-Using%20Llama%202%20as%20OCR%20Vision%20AI.ipynb">OCR Vision Document AI using Llama 2, ChatGPT</a><br/>
-<a href="https://github.com/AmitXShukla/RPA/blob/main/notebooks/llama2-as%20Supply%20Chain%20assistant.ipynb">Automating Supply Chain, 3 way Match, Duplicate Invoices</a><br/>
-
-## 🌱 Data Analytics
-<a href="https://github.com/AmitXShukla/RPA/blob/main/notebooks/Python%20-%20Polars%20dataframe%20complete%20user%20guide.ipynb">The Ultimate Guide to Data Wrangling with Python | Rust Polars Data Frame</a><br/>
 
 ## 💡 I’m currently working on ...<br/>
 #### 🔭 AI Projects : WIP .ai apps ...<br/>
