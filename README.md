@@ -1,5 +1,6 @@
-### about me 👋
 <!--
+### about me 👋
+
 **AmitXShukla/AmitXShukla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -21,7 +22,7 @@ Here are some ideas to get you started:
 [<img src="https://raw.githubusercontent.com/AmitXShukla/AmitXShukla.github.io/master/assets/icons/medium.svg" width="30px" height="30px">](https://amit-shukla.medium.com/)
 -->
 
-### about you 👯
+### Thank you 👯
 You've landed here because you've taken an interest in one of my projects. Regardless of which link led you here, I sincerely want to <b><u>express my gratitude</b></u> for your curiosity.<br/><br/>
 Believe me, bringing a real-life working project to fruition involves a significant amount of effort.
 You are here, because you got interest in one of my projects.<br/>
