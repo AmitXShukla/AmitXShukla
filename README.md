@@ -24,8 +24,7 @@ Here are some ideas to get you started:
 
 ### Thank you 👯
 You've landed here because you've taken an interest in one of my projects. Regardless of which link led you here, I sincerely want to <b><u>express my gratitude</b></u> for your curiosity.<br/><br/>
-Believe me, bringing a real-life working project to fruition involves a significant amount of effort.
-You are here, because you got interest in one of my projects.<br/>
+Believe me, bringing a real-life working project to fruition involves a significant amount of effort.<br/>
 If you enjoy my project, kindly give it a GitHub star [⭐](https://github.com/AmitXShukla) and subscribe my [▶️](https://youtube.com/@amit.shukla) channel and follow me at [🐱](https://github.com/AmitXShukla) and [𝕏](https://twitter.com/ashuklax). Your support motivates me to tackle more challenges and create additional community projects for you.
 <br/>
 Stars, followers and subscribers like you, is what motivate me to take on more challanges and deliver more community projects for you.
