@@ -43,10 +43,19 @@ Please use the GitHub repository issues tab. Check open/closed issues first, as 
 ## ⚡ Complete Projects with source code
 -->
 
-Author: <a href="https://amitxshukla.github.io/AgentsOfAI/"><img width="50" height="70" alt="image" src="https://github.com/user-attachments/assets/f013e626-2209-4314-acde-16254b6c4598" />
-</a>   <a href="https://amitxshukla.github.io/Mojo/intro.html"><img width="200" height="50" alt="image" src="https://amitxshukla.github.io/Mojo/_static/logo.png" />   <a href="https://amitxshukla.github.io/MyBookOfJulia/intro.html"><img width="100" height="50" alt="image" src="https://github.com/AmitXShukla/MyBookOfJulia/blob/main/book-src/images/logo.png?raw=true" />
-</a><br/><br/>
-## 💡 Latest: Gen AI Startup
+## **Build Your Own Language Model 🚀🧠💻✨**
+
+From basic character-level GPT-2 (SanskritGPT · UrduGPT · TamilGPT · TeluguGPT · KannadaGPT)  
+→ Fine-tuning · Mixture-of-Experts (MoE) · Knowledge Distillation · Model Serving · Scaling to Trillions of Parameters  
+
+Complete 2026 📖 e-book → [link]
+
+## 📖 Author
+<a href="https://amitxshukla.github.io/AgentsOfAI/"><img width="50" height="70" alt="image" src="https://github.com/user-attachments/assets/f013e626-2209-4314-acde-16254b6c4598" /></a>
+<a href="https://amitxshukla.github.io/Mojo/intro.html"><img width="200" height="50" alt="image" src="https://amitxshukla.github.io/Mojo/_static/logo.png" />
+<a href="https://amitxshukla.github.io/MyBookOfJulia/intro.html"><img width="100" height="50" alt="image" src="https://github.com/AmitXShukla/MyBookOfJulia/blob/main/book-src/images/logo.png?raw=true" /></a>
+
+## 💡 Gen AI Startup
 <a href = "https://github.com/AmitXShukla/GenAI/blob/master/AI-Agents/NemoClaw.md">NemoClaw OpenClaw - Fraud Detection Enterprise AI Agent</a><br>
 <a href="https://github.com/Dankflee/RAG-Time_Expense_HR/tree/main">RAG based HR Time & Expense Management App</a><br>
 <a href="https://github.com/AmitXShukla/GenAI">Grok 3.0</a> - <a href="https://github.com/AmitXShukla/GenAI/blob/master/Grok3.0/grok3.ipynb">demo</a><br/>
