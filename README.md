@@ -27,7 +27,7 @@ You've landed here because you've taken an interest in one of my projects. Regar
 Believe me, bringing a real-life working project to fruition involves a significant amount of effort.<br/>
 If you enjoy my project, kindly give it a GitHub star [⭐](https://github.com/AmitXShukla) and subscribe my [▶️](https://youtube.com/@amit.shukla) channel and follow me at [🐱](https://github.com/AmitXShukla) and [𝕏](https://twitter.com/ashuklax). Your support motivates me to tackle more challenges and create additional community projects for you.
 <br/>
-Stars, followers and subscribers like you, is what motivate me to take on more challanges and deliver more community projects for you.
+Stars, followers and subscribers like you, is what motivate me to take on more challenges and deliver more community projects for you.
 
 ---
 <!--
@@ -44,7 +44,7 @@ Please use the GitHub repository issues tab. Check open/closed issues first, as 
 -->
 
 Author: <a href="https://amitxshukla.github.io/AgentsOfAI/"><img width="50" height="70" alt="image" src="https://github.com/user-attachments/assets/f013e626-2209-4314-acde-16254b6c4598" />
-</a>   <a href="https://amitxshukla.github.io/Mojo/intro.html"><img width="200" height="50" alt="image" src="https://amitxshukla.github.io/Mojo/_static/logo.png" />   <a href="https://amitxshukla.github.io/Julia/intro.html"><img width="100" height="50" alt="image" src="https://github.com/AmitXShukla/MyBookOfJulia/blob/main/book-src/images/logo.png?raw=true" />
+</a>   <a href="https://amitxshukla.github.io/Mojo/intro.html"><img width="200" height="50" alt="image" src="https://amitxshukla.github.io/Mojo/_static/logo.png" />   <a href="https://amitxshukla.github.io/MyBookOfJulia/intro.html"><img width="100" height="50" alt="image" src="https://github.com/AmitXShukla/MyBookOfJulia/blob/main/book-src/images/logo.png?raw=true" />
 </a><br/><br/>
 ## 💡 Latest: Gen AI Startup
 <a href = "https://github.com/AmitXShukla/GenAI/blob/master/AI-Agents/NemoClaw.md">NemoClaw OpenClaw - Fraud Detection Enterprise AI Agent</a><br>
