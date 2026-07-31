@@ -45,10 +45,10 @@ Please use the GitHub repository issues tab. Check open/closed issues first, as 
 
 ## 🚀 **Build Your Own 🧠 Language Model 💻✨**
 
-From basic character-level GPT-2 (SanskritGPT · UrduGPT · TamilGPT · TeluguGPT · KannadaGPT)  
+From basic character-level GPT-2 (<a href="https://github.com/AmitXShukla/LLM">SanskritGPT</a> · <a href="https://github.com/AmitXShukla/LLM">UrduGPT</a> · TamilGPT · TeluguGPT · KannadaGPT)  
 → Fine-tuning · Mixture-of-Experts (MoE) · Knowledge Distillation · Model Serving · Scaling to Trillions of Parameters  
 
-Complete 2026 📖 e-book → [link]
+Complete 2026 → <a href="https://amitxshukla.github.io/LLM">📖 e-book</a>
 
 ## 📖 Author
 <a href="https://amitxshukla.github.io/AgentsOfAI/"><img width="50" height="70" alt="image" src="https://github.com/user-attachments/assets/f013e626-2209-4314-acde-16254b6c4598" /></a>
