@@ -45,9 +45,13 @@ Please use the GitHub repository issues tab. Check open/closed issues first, as 
 ## 📖 Author
 <a href="https://amitxshukla.github.io/AgentsOfAI/"><img width="75" height="100" alt="image" src="https://github.com/user-attachments/assets/f013e626-2209-4314-acde-16254b6c4598" /></a> <a href="https://amitxshukla.github.io/Mojo/intro.html"><img width="200" height="50" alt="image" src="https://amitxshukla.github.io/Mojo/_static/logo.png" /> <a href="https://amitxshukla.github.io/MyBookOfJulia/intro.html"><img width="100" height="50" alt="image" src="https://github.com/AmitXShukla/MyBookOfJulia/blob/main/book-src/images/logo.png?raw=true" /></a> <a href="https://amitxshukla.github.io/LLM"><img width="300" height="100" alt="image" src="https://github.com/AmitXShukla/LLM/blob/main/book/images/language.jpg?raw=true" /></a>
 
-## 🚀 **Build Your Own 🧠 Language Model 💻✨**
+## 🚀 **Build Your Own 🧠 Language Model 💻**
 From basic character-level <a href="https://amitxshukla.github.io/LLM/build-transformer/">GPT-2 Transformer</a> (<a href="https://github.com/AmitXShukla/LLM">SanskritGPT</a> · <a href="https://github.com/AmitXShukla/LLM">UrduGPT</a> · TamilGPT · TeluguGPT · KannadaGPT)  
 → Fine-tuning · Mixture-of-Experts (MoE) · Knowledge Distillation · Model Serving · Scaling to Trillions of Parameters  : Complete 2026 → <a href="https://amitxshukla.github.io/LLM">📖 e-book</a>
+
+## ✨ **ERP from Scratch, with Python**
+<a href="https://amitxshukla.github.io/GeneralLedger">General Ledger</a><br/>
+<a href="https://amitxshukla.github.io/P2P/">Procure to Pay</a><br/>
 
 ## 💡 Gen AI ERP Agents
 <a href = "https://github.com/AmitXShukla/GenAI/blob/master/AI-Agents/NemoClaw.md">NemoClaw OpenClaw - Fraud Detection Enterprise AI Agent</a><br>
@@ -95,12 +99,10 @@ Taxology.ai<br/>
 TaxAnalytics.jl<br/>
 CommunityWatch<br/>
 <a href="https://github.com/AmitXShukla/eCommerce.ai">eCommerce.ai</a><br/>
-<a href="https://github.com/AmitXShukla/P2P.ai">P2P.ai</a><br/>
 <a href="https://github.com/AmitXShukla/HazardAhead.ai">HazardAhead.ai</a><br/>
 <a href="https://github.com/AmitXShukla/RPA">Data Analytics</a><br/>
 <a href="https://github.com/AmitXShukla/RPA">ETL Datawarehouse | ELT Data Lake</a><br/>
 <a href="https://github.com/AmitXShukla/MyBookOfJulia">MyBookOfJulia</a><br/>
-<a href="https://github.com/AmitXShukla/GeneralLedger.jl">GeneralLedger.jl</a><br/>
 OCR.ai<br/>
 MatchException.jl<br/>
 <a href="https://github.com/AmitXShukla/CT-NLM-CDC-NIH.ai">CT-NLM-CDC-NIH.ai</a><br/><br/>
