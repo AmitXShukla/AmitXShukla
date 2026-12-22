@@ -20,7 +20,6 @@ Here are some ideas to get you started:
 [<img src="https://raw.githubusercontent.com/AmitXShukla/AmitXShukla.github.io/master/assets/icons/github.svg" width="30px" height="30px">](https://github.com/AmitXShukla)
 [<img src="https://raw.githubusercontent.com/AmitXShukla/AmitXShukla.github.io/master/assets/icons/twitter_1.svg" width="30px" height="30px">](https://twitter.com/ashuklax)
 [<img src="https://raw.githubusercontent.com/AmitXShukla/AmitXShukla.github.io/master/assets/icons/medium.svg" width="30px" height="30px">](https://amit-shukla.medium.com/)
--->
 
 ### Thank you 👯
 You've landed here because you've taken an interest in one of my projects. Regardless of which link led you here, I sincerely want to <b><u>express my gratitude</b></u> for your curiosity.<br/><br/>
@@ -29,29 +28,59 @@ If you enjoy my project, kindly give it a GitHub star [⭐](https://github.com/A
 <br/>
 Stars, followers and subscribers like you, is what motivate me to take on more challenges and deliver more community projects for you.
 
----
-<!--
 💬 Ask me about Pro versions ... They're custom versions (free for NGOs) tailored to meet specific business requirements. Instead of throwing any sales pitches for Pro versions, I recommend using my free community projects. When you need a custom version for your NGO, reach out to me.
 
 📫 How to reach me ... Most of my blogs/videos focus on building real-life Professional apps/projects. For better assistance, provide detailed error screenshots and console logs at GitHub repository instead of using YouTube Chat.
 
 Please use the GitHub repository issues tab. Check open/closed issues first, as your questions may already be answered there. If not, open a new issue with comprehensive details.
 
-### 😄 My Bio: ...
-<A href="https://amitxshukla.github.io/aboutus">https://amitxshukla.github.io</a><br/>
-
-## ⚡ Complete Projects with source code
+## 😄 My Bio: ...
+<A href="https://amitxshukla.github.io">https://amitxshukla.github.io</a><br/>
 -->
-## 📖 Author
-<a href="https://amitxshukla.github.io/AgentsOfAI/"><img width="75" height="100" alt="image" src="https://github.com/user-attachments/assets/f013e626-2209-4314-acde-16254b6c4598" /></a> <a href="https://amitxshukla.github.io/Mojo/intro.html"><img width="200" height="50" alt="image" src="https://amitxshukla.github.io/Mojo/_static/logo.png" /> <a href="https://amitxshukla.github.io/MyBookOfJulia/intro.html"><img width="100" height="50" alt="image" src="https://github.com/AmitXShukla/MyBookOfJulia/blob/main/book-src/images/logo.png?raw=true" /></a> <a href="https://amitxshukla.github.io/LLM"><img width="300" height="100" alt="image" src="https://github.com/AmitXShukla/LLM/blob/main/book/images/language.jpg?raw=true" /></a>
+## Thank You
 
-## 🚀 **Build Your Own 🧠 Language Model 💻**
-From basic character-level <a href="https://amitxshukla.github.io/LLM/build-transformer/">GPT-2 Transformer</a> (<a href="https://github.com/AmitXShukla/LLM">SanskritGPT</a> · <a href="https://github.com/AmitXShukla/LLM">UrduGPT</a> · TamilGPT · TeluguGPT · KannadaGPT)  
-→ Fine-tuning · Mixture-of-Experts (MoE) · Knowledge Distillation · Model Serving · Scaling to Trillions of Parameters  : Complete 2026 → <a href="https://amitxshukla.github.io/LLM">📖 e-book</a>
+Thank you for your interest in my work. Building production-ready projects takes significant effort, and your support makes a real difference.
 
-## ✨ **ERP from Scratch, with Python**
-<a href="https://amitxshukla.github.io/GeneralLedger">General Ledger</a><br/>
-<a href="https://amitxshukla.github.io/P2P/">Procure to Pay</a><br/>
+If you find value in these projects, please consider:
+- ⭐ Starring the repositories on [GitHub](https://github.com/AmitXShukla)
+- Subscribing to my [YouTube channel](https://youtube.com/@amit.shukla)
+- Following me on [GitHub](https://github.com/AmitXShukla), [X](https://x.com/ashuklax), [Medium](https://amit-shukla.medium.com/) and [Hackernoon](https://hackernoon.com/u/amitshukla)
+
+Your support helps me continue creating and sharing more open-source projects.
+
+**Bio & Portfolio:** [amitxshukla.github.io](https://amitxshukla.github.io)
+
+## 🧠 Author of
+<a href="https://amitxshukla.github.io/AgentsOfAI/"><img width="75" height="100" alt="image" src="https://github.com/user-attachments/assets/f013e626-2209-4314-acde-16254b6c4598" /></a> <a href="https://amitxshukla.github.io/Mojo/intro.html"><img width="200" height="50" alt="image" src="https://amitxshukla.github.io/Mojo/_static/logo.png" /> <a href="https://amitxshukla.github.io/MyBookOfJulia/intro.html"><img width="100" height="50" alt="image" src="https://github.com/AmitXShukla/MyBookOfJulia/blob/main/book-src/images/logo.png?raw=true" /></a><br/>
+<a href="https://amitxshukla.github.io/LLM"><img width="300" height="100" alt="image" src="https://github.com/AmitXShukla/LLM/blob/main/book/images/language.jpg?raw=true" /></a><br/><a href="https://amitxshukla.github.io/GeneralLedger">📒 General Ledger</a>
+<a href="https://amitxshukla.github.io/P2P/">🧾 Procure to Pay</a>
+<a href="https://amitxshukla.github.io/ecommerce/">🛒 eCommerce</a>
+<a href="https://amitxshukla.github.io/erpagents/">🤖 ERP AI Agents</a>
+
+## 🚀 **Build Your Own Language Model**
+From scratch character-level GPT-2 Transformer → full production stack
+
+Start here:
+🔗 [Build the Transformer](https://amitxshukla.github.io/LLM/build-transformer/)
+
+Language-specific models:
+🕉️ SanskritGPT · 📜 UrduGPT · 🪔 TamilGPT · 🪷 TeluguGPT · 🎭 KannadaGPT
+→ [GitHub Repo](https://github.com/AmitXShukla/LLM)
+
+Master the complete journey:
+✨ Fine-tuning · 🧩 Mixture-of-Experts (MoE) · 🧪 Knowledge Distillation
+⚡ Model Serving · 📈 Scaling to Trillions of Parameters
+
+📖 Complete 2026 eBook → [Read Now](https://amitxshukla.github.io/LLM)
+
+## ✨ **ERP from Scratch with Python**
+📚 Complete eBook Collection
+Build real-world enterprise systems from the ground up — pure Python, zero fluff.
+
+  📒 [General Ledger](https://amitxshukla.github.io/GeneralLedger)<br/>
+  🧾 [Procure to Pay](https://amitxshukla.github.io/P2P/)<br/>
+  🛒 [eCommerce](https://amitxshukla.github.io/ecommerce/)<br/>
+  🤖 [ERP AI Agents](https://amitxshukla.github.io/erpagents/)
 
 ## 💡 Gen AI ERP Agents
 <a href = "https://github.com/AmitXShukla/GenAI/blob/master/AI-Agents/NemoClaw.md">NemoClaw OpenClaw - Fraud Detection Enterprise AI Agent</a><br>
@@ -98,15 +127,11 @@ From basic character-level <a href="https://amitxshukla.github.io/LLM/build-tran
 Taxology.ai<br/>
 TaxAnalytics.jl<br/>
 CommunityWatch<br/>
-<a href="https://github.com/AmitXShukla/eCommerce.ai">eCommerce.ai</a><br/>
 <a href="https://github.com/AmitXShukla/HazardAhead.ai">HazardAhead.ai</a><br/>
 <a href="https://github.com/AmitXShukla/RPA">Data Analytics</a><br/>
 <a href="https://github.com/AmitXShukla/RPA">ETL Datawarehouse | ELT Data Lake</a><br/>
-<a href="https://github.com/AmitXShukla/MyBookOfJulia">MyBookOfJulia</a><br/>
 OCR.ai<br/>
 MatchException.jl<br/>
 <a href="https://github.com/AmitXShukla/CT-NLM-CDC-NIH.ai">CT-NLM-CDC-NIH.ai</a><br/><br/>
 supporting Data Science Packages <br/>
-<a href="https://github.com/AmitXShukla/P2P.jl">Procure2Pay.jl</a><br/>
-<a href="https://github.com/AmitXShukla/Inventory.ai">Live Inventory Management app (Flutter)</a><br/>
-<a href="https://github.com/AmitXShukla/Rapyd">B2B|C Smart Ads, Invoices Rapyd Payment solution</a><br/>
+<a href="https://github.com/AmitXShukla/Inventory.ai">Live Inventory Agent</a><br/>
