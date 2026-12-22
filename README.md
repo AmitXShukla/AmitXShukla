@@ -43,8 +43,8 @@ Thank you for your interest in my work. Building production-ready projects takes
 
 If you find value in these projects, please consider:
 - ⭐ Starring the repositories on [GitHub](https://github.com/AmitXShukla)
-- Subscribing to my [YouTube channel](https://youtube.com/@amit.shukla)
-- Following me on [GitHub](https://github.com/AmitXShukla), [X](https://x.com/ashuklax), [Medium](https://amit-shukla.medium.com/) and [Hackernoon](https://hackernoon.com/u/amitshukla)
+- 🔔 Subscribing to my [YouTube channel](https://youtube.com/@amit.shukla)
+- ➕ Following me on [GitHub](https://github.com/AmitXShukla), [X](https://x.com/ashuklax), [Medium](https://amit-shukla.medium.com/) and [Hackernoon](https://hackernoon.com/u/amitshukla)
 
 Your support helps me continue creating and sharing more open-source projects.
 
@@ -52,10 +52,15 @@ Your support helps me continue creating and sharing more open-source projects.
 
 ## 🧠 Author of
 <a href="https://amitxshukla.github.io/AgentsOfAI/"><img width="75" height="100" alt="image" src="https://github.com/user-attachments/assets/f013e626-2209-4314-acde-16254b6c4598" /></a> <a href="https://amitxshukla.github.io/Mojo/intro.html"><img width="200" height="50" alt="image" src="https://amitxshukla.github.io/Mojo/_static/logo.png" /> <a href="https://amitxshukla.github.io/MyBookOfJulia/intro.html"><img width="100" height="50" alt="image" src="https://github.com/AmitXShukla/MyBookOfJulia/blob/main/book-src/images/logo.png?raw=true" /></a><br/>
-<a href="https://amitxshukla.github.io/LLM"><img width="300" height="100" alt="image" src="https://github.com/AmitXShukla/LLM/blob/main/book/images/language.jpg?raw=true" /></a><br/><a href="https://amitxshukla.github.io/GeneralLedger">📒 General Ledger</a>
-<a href="https://amitxshukla.github.io/P2P/">🧾 Procure to Pay</a>
-<a href="https://amitxshukla.github.io/ecommerce/">🛒 eCommerce</a>
-<a href="https://amitxshukla.github.io/erpagents/">🤖 ERP AI Agents</a>
+<a href="https://amitxshukla.github.io/LLM"><img width="300" height="100" alt="image" src="https://github.com/AmitXShukla/LLM/blob/main/book/images/language.jpg?raw=true" /></a><br/>
+### ✨ **ERP from Scratch with Python**
+📚 Complete eBook Collection
+Build real-world enterprise systems from the ground up — pure Python, zero fluff.
+
+  📒 [General Ledger](https://amitxshukla.github.io/GeneralLedger)<br/>
+  🧾 [Procure to Pay](https://amitxshukla.github.io/P2P/)<br/>
+  🛒 [eCommerce](https://amitxshukla.github.io/ecommerce/)<br/>
+  🤖 [ERP AI Agents](https://amitxshukla.github.io/erpagents/)
 
 ## 🚀 **Build Your Own Language Model**
 From scratch character-level GPT-2 Transformer → full production stack
@@ -72,15 +77,6 @@ Master the complete journey:
 ⚡ Model Serving · 📈 Scaling to Trillions of Parameters
 
 📖 Complete 2026 eBook → [Read Now](https://amitxshukla.github.io/LLM)
-
-## ✨ **ERP from Scratch with Python**
-📚 Complete eBook Collection
-Build real-world enterprise systems from the ground up — pure Python, zero fluff.
-
-  📒 [General Ledger](https://amitxshukla.github.io/GeneralLedger)<br/>
-  🧾 [Procure to Pay](https://amitxshukla.github.io/P2P/)<br/>
-  🛒 [eCommerce](https://amitxshukla.github.io/ecommerce/)<br/>
-  🤖 [ERP AI Agents](https://amitxshukla.github.io/erpagents/)
 
 ## 💡 Gen AI ERP Agents
 <a href = "https://github.com/AmitXShukla/GenAI/blob/master/AI-Agents/NemoClaw.md">NemoClaw OpenClaw - Fraud Detection Enterprise AI Agent</a><br>
